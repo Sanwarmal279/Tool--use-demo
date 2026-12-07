@@ -1,0 +1,7 @@
+{
+  "Mechanical Keyboard": { "price": 89.99, "currency": "USD" },
+  "Wireless Mouse": { "price": 24.50, "currency": "USD" },
+  "USB-C Hub": { "price": 39.00, "currency": "USD" },
+  "27-inch Monitor": { "price": 219.00, "currency": "USD" },
+  "Laptop Stand": { "price": 32.75, "currency": "USD" }
+}
